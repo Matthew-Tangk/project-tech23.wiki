@@ -10,7 +10,7 @@
 * [Version Control](.git)
 * [Local Dev Environment](.local)
 * [Linters and Standards](.linters)
-* [Deployment](.deployment)
+
 
 ## Server-side
 * [Templating engine](.templating)
