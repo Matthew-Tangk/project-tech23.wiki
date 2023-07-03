@@ -15,14 +15,14 @@
 ## Server-side
 * [Templating engine](Templating)
 * [Application structure](Structure)
-* [Database structure](.database)
+* [Database structure](Database)
 
 ## Client-side
-* [Progressive Enhancement](.enhancement)
-* [API's research](.api)
-* [Client-side Component](.component)
+* [Progressive Enhancement](Enhancement)
+* [API's research](Api)
+* [Client-side Component](Component)
 
 ## Meta 
 * [Feedback](feedback)
-* [Process](.process)
-* [Resources](.resources)
+
+* [Resources](Resources)
