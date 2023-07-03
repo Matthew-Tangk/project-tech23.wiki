@@ -23,6 +23,6 @@
 * [Client-side Component](.component)
 
 ## Meta 
-* [Feedback](.feedback)
+* [Feedback](feedback)
 * [Process](.process)
 * [Resources](.resources)
