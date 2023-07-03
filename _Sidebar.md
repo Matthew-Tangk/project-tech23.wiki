@@ -1,20 +1,20 @@
 ## Concept
-* [Ideas & Concept](.concept)
-* [Target Audience](.audience)
-* [Job Stories](.story)
-* [Requirements](.requirements)
-* [Design & Styling](.design)
-* [Interface](.interface)
+* [Ideas & Concept](Concept)
+* [Target Audience](Audience)
+* [Job Stories](Story)
+* [Requirements](Requirements)
+* [Design & Styling](Design)
+* [Interface](Interface)
 
 ## Configuration
-* [Version Control](.git)
-* [Local Dev Environment](.local)
-* [Linters and Standards](.linters)
+* [Version Control](Git)
+* [Local Dev Environment](Local)
+* [Linters and Standards](Linters)
 
 
 ## Server-side
-* [Templating engine](.templating)
-* [Application structure](.structure)
+* [Templating engine](Templating)
+* [Application structure](Structure)
 * [Database structure](.database)
 
 ## Client-side
