@@ -1,27 +1,27 @@
 ## Concept
 * [Ideas & Concept](.concept)
 * [Target Audience](.audience)
-* [Job Stories](Story)
-* [Requirements](Requirements)
-* [Design & Styling](Design)
-* [Interface](Interface)
+* [Job Stories](.story)
+* [Requirements](.requirements)
+* [Design & Styling](.design)
+* [Interface](.interface)
 
 ## Configuration
-* [Version Control](Git)
-* [Local Dev Environment](Local)
-* [Linters and Standards](Linters)
+* [Version Control](.git)
+* [Local Dev Environment](.local)
+* [Linters and Standards](.linters)
 
 
 ## Server-side
-* [Templating engine](Templating)
-* [Application structure](Structure)
-* [Database structure](Database)
+* [Templating engine](.templating)
+* [Application structure](.structure)
+* [Database structure](.database)
 
 ## Client-side
-* [Progressive Enhancement](Enhancement)
-* [API's research](Api)
-* [Client-side Component](Component)
+* [Progressive Enhancement](.enhancement)
+* [API's research](.api)
+* [Client-side Component](.component)
 
 ## Meta 
-* [Feedback](feedback)
-* [Resources](Resources)
+* [Feedback](.feedback)
+* [Resources](.resources)
