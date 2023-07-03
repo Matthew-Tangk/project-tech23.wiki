@@ -1,6 +1,6 @@
 ## Concept
-* [Ideas & Concept](Concept)
-* [Target Audience](Audience)
+* [Ideas & Concept](.concept)
+* [Target Audience](.audience)
 * [Job Stories](Story)
 * [Requirements](Requirements)
 * [Design & Styling](Design)
