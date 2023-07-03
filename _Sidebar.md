@@ -24,5 +24,4 @@
 
 ## Meta 
 * [Feedback](feedback)
-
 * [Resources](Resources)
